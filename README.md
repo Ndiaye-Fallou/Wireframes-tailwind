@@ -13,7 +13,7 @@ Site web d'une seule page (wireframes), réalisé avec HTML et Tailwind CSS.
 | Mahamadou Fallou NDIAYE (chef de projet) | Body | `feature/fallou` | `Style body` |
 | Assane GUEYE | section 3 et 5 | `feature/assane` | `Section 3 (Ajout 6 rectangles)`, `Section 5 (Ajout 4 cercles)` |
 | Warren SOULTON| 6 et 7 | `feature/warren` | `Section 6 (Ajout 2 rectangles)`, `Section 7 (Ajout 4 cercles et deux rectangles)` |
-| Fary THIOYE | section 1, 2 et 4 | `feature/fary` | `Section 1 (Ajout 2 rectangles)`, `Section 2 (Ajout 1 petit rectangle)`,`Section  (Ajout 1 grand rectangle)` |
+| Fary THIOYE | section 1, 2 et 4 | `feature/fary` | `Section 1 (Ajout 2 rectangles)`, `Section 2 (Ajout 1 petit rectangle)`,`Section 4 (Ajout 1 grand rectangle)` |
 
 
 ## Rôle du chef de projet
